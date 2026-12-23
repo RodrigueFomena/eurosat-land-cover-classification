@@ -1,0 +1,7 @@
+# Tested with Python 3.13
+torch>=2.6
+torchvision>=0.21   # needed for the EuroSAT download from Hugging Face
+numpy>=2.1
+matplotlib>=3.10
+scikit-learn>=1.6
+jupyter>=1.1
